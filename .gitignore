@@ -1,0 +1,9 @@
+# System and Editor folders
+__pycache__/
+*.pyc
+.vs/
+.vscode/
+
+# Virtual Environment (if you have one later)
+env/
+venv/
